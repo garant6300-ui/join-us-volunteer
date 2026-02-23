@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>義工登記系統</title>
+<style>
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    text-align:center;
+}
+.container{
+    background:white;
+    width:350px;
+    margin:50px auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px #ccc;
+}
+input, select{
+    width:90%;
+    padding:8px;
+    margin:8px 0;
+}
+button{
+    padding:10px 20px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    border-radius:5px;
+}
+button:hover{
+    background:#45a049;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>義工登記表</h2>
+
+<form onsubmit="showMessage(event)">
+<input type="text" placeholder="姓名" required><br>
+<input type="tel" placeholder="電話" required><br>
+<input type="email" placeholder="Email" required><br>
+
+<select required>
+<option value="">請選擇時段</option>
+<option>上午</option>
+<option>下午</option>
+<option>晚上</option>
+</select><br>
+
+<button type="submit">送出報名</button>
+</form>
+
+<p id="message"></p>
+
+</div>
+
+<script>
+function showMessage(event){
+    event.preventDefault();
+    document.getElementById("message").innerHTML="✅ 登記成功！感謝您的報名！";
+}
+</script>
+
+</body>
+</html>
